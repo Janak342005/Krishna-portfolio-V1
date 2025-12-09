@@ -1,0 +1,366 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+    font-family: 'oswald';
+
+}
+
+#main{
+    width: 100%;
+    height: 100%;
+}
+
+.intro{
+    width: 100%;
+    height: 43%;
+    padding: 24px 80px;
+
+}
+
+.intro h1{
+    font-size: 98px;
+    font-weight: 400;
+    line-height: 96px;
+    letter-spacing: -3px;
+    text-transform: uppercase;
+}
+
+.intro .low{
+    width: 100%;
+    height: 10%;
+    margin-top: 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-transform: capitalize;
+    font-size: 24px;
+}
+
+
+
+
+.hero-image{
+    width: 100%;
+    height: 87%;
+    background-image: url("./Krishna\ img.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+
+.about-me{
+    width: 100%;
+    height: 78%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding: 20px 50px;
+}
+
+.main-text{
+    width: 68%;
+    height: 100%;
+    border-right: 4px solid black;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-text h3{
+    font-size: 98px;
+    text-align: start;
+    font-weight: 700;
+    line-height: 107px;
+    letter-spacing: -2px;
+
+}
+
+.info-text{
+    width: 32%;
+    height: 100%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: start;
+}
+
+.info-text h3{
+    font-size: 34px;
+}
+
+.links{
+    width: 100%;
+    height: 10%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.link{
+    width: 50px;
+    height: 50px;
+    border: 2px solid black;
+    border-radius: 50%;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+}
+
+.link:hover{
+    cursor: pointer;
+    color: crimson;
+    background-color: wheat;
+}
+
+hr{
+    width: 94%;
+    border: 3px solid black;
+    margin: auto;
+    
+}
+
+
+.what-i-do{
+    width: 100%;
+    height: 87%;
+    padding: 20px 60px;
+    display: flex;
+
+}
+
+.small-text{
+    width: 36%;
+    height: 100%;
+    padding: 38px;
+    font-size: 28px;
+}
+
+.things-i-do{
+    width: 66%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.things-i-do hr{
+     width: 96%;
+     border: 2px solid black;
+}
+
+.things-i-do h2{
+    font-size: 23px;
+    
+}
+
+.work-one{
+    width: 100%;
+    height: 48%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.drawing{
+    width: 48%;
+    height: 100%;
+    border-right: 3px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.drawing:hover{
+    background-image: url("./Work\ 2\ img.jpeg");
+    background-position: center;
+    background-size: cover;
+    border-radius: 20px;
+    color: crimson;
+}
+
+.artist{
+    width: 48%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.artist:hover{
+    background-image: url("./Work\ img.jpeg");
+    background-position: center;
+    background-size: cover;
+    color: crimson;
+    border-radius: 20px;
+}
+
+.work-two{
+    width: 100%;
+    height: 48%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.arclic{
+    width: 48%;
+    height: 100%;
+    border-right: 3px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 20px;
+}
+
+.arclic:hover{
+    background-image: url("./ai-generated-8531104_1280.png");
+    background-position: center;
+    background-size: cover;
+    color: crimson;
+    border-radius: 20px;
+}
+
+.illustrations{
+    width: 48%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.illustrations:hover{
+    background-image: url("./Favicon\ img.jpeg");
+    background-position: center;
+    background-size: cover;
+    color: crimson;
+    border-radius: 20px;
+}
+
+
+.work{
+    width: 100%;
+    height: 24%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 40px;
+    font-size: 34px;
+}
+
+.work h4{
+    font-size: 27px;
+}
+
+.Arclicn{
+    width: 100%;
+    height: 88%;
+    background-image: url("./Work\ img.jpeg");
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.info-work{
+    width: 100%;
+    height: 21%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 34px;
+}
+
+.info-work h4{
+    font-size: 28px;
+}
+
+.draw{
+    width: 100%;
+    height: 88%;
+    background-image: url("./Work\ 2\ img.jpeg");
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+
+.logo-design{
+    width: 100%;
+    height: 88%;
+    background-image: url("./Favicon\ img.jpeg");
+    background-position: top;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+
+
+footer{
+    width: 100%;
+    height: 68%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+footer div{
+    width: 33%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.right-footer{
+    background-image: url("./Krishna\ img.jpeg");
+    background-position: center;
+    background-size: cover;
+}
+
+.middle-footer{
+    background-image: url("./20251128_085813.jpg");
+    background-position: center;
+    background-size: cover;
+}
+
+.left-footer{
+    background-image: url("./20251129_210636.jpg");
+    background-position: center;
+    background-size: cover;
+}
+
+
+.last-text{
+    font-size: 36px;
+    text-transform: capitalize;
+    text-align: center;
+    width: 100%;
+}
+
+
+
+
+
+
+
+
+
+
